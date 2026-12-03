@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        let fruits = ["mangue","raisin","figue","kiwi"];
+        //affiche la liste de fruits disponibles;
+        for(let i=0; i<fruits.length;i++){
+            document.write(fruits[i]+"<br/>");
+        }
+        //demande au client quel fruit il veut:
+        let demande_client = prompt("quelle fruiy voulez vous acheter");
+        //j'ai utilisé la rechercher séquentielle
+        c=-1;
+        do{
+            c++
+        }while((demande_client!=fruits[c]) && (c<fruits.length))
+        if(demande_client!=fruits[c]){
+            document.write("<br> Indisponible <br>");
+        }
+        else{
+            fruits[c]=' ';
+            alert("ok!");
+
+            document.write("<br> deuxième affichage <br>");
+
+            for (var i=0; i<fruits.length;i++){
+                document.write(fruits[i] + "<br>");
+            }
+        
+        }
+
+    </script>
+</body>
+</html>

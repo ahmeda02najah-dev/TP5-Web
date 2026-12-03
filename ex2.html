@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+
+<body>
+    <script>
+        let ch = prompt("Donner une chaine :");
+        let ch1 = "";
+
+        for (let i = 0; i < Math.round(ch.length / 2); i++) {
+            ch1 = ch[i] + ch1;
+        }
+
+        if (ch == ch1)
+            alert("Palindrome");
+        else
+            alert("Non palindrome");
+
+
+    </script>
+
+</body>
+
+</html>

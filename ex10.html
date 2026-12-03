@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        let Ch = prompt("Donner une chaîne :");
+
+        for (let i = 0; i < Ch.length - 1; i++) {
+
+            if (Ch[i] != Ch[i + 1]) {
+
+                let bg = Ch[i] + Ch[i + 1];
+                let nb = 0;
+                let existe = false;
+
+                for (let j = 0; j < Ch.length - 1; j++) {
+
+                    if (Ch[j] + Ch[j + 1] == bg) {
+                        nb++;
+                    }
+
+                }
+
+                for (let k = 0; k < i; k++) {
+
+                    if (Ch[k] + Ch[k + 1] == bg) {
+                        existe = true;
+                    }
+
+                }
+
+                if (existe == false) {
+                    document.write("Le nombre d'occurrences de "
+                        + bg + " est " + nb + "<br>");
+                }
+
+            }
+
+        }
+
+    </script>
+
+
+
+</body>
+
+</html>

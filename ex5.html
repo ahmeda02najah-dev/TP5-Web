@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    var semaine = ['lun', 'mra', 'mer', 'jeu', 'ven', 'sam', 'ddi'];
+
+    // 1. Retirer la dernière valeur
+    semaine.pop();
+
+    // 2. Afficher les valeurs du tableau
+    for(let i=0;i<semaine.length;i++){
+        document.write( semaine[i] + "<br>");
+    }
+
+    // 3. Ajouter dim à la fin de tableau
+    semaine.push('dim');
+
+    // 4. Remplacer mra par mar
+    semaine[1] = 'mar';
+
+    // 5. Afficher le nombre de valeurs
+    document.write("taille du tableau : " + semaine.length + "<br>");
+
+    // 6. Afficher la troisième valeur
+    document.write("Troisième valeur : " + semaine[2]);
+
+</script>
+
+    
+</body>
+</html>

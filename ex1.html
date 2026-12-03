@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        let a = Number(prompt("donner a :"));
+        let b = Number(prompt("donner b :"));
+        let c = Number(prompt("donner c :"));
+        delta= Math.pow(b,2)-4*a*c;
+        if (delta==0){
+            alert("la solution X0 = "+ -b/(2*a));
+        }
+        else if(delta>0){
+            alert("la solution X1 ="+(-b+math.sqrt(delta))/2*a+"la solution X2 ="+(-b-math.sqrt(delta))/2*a);
+        }
+        else{
+            alert("pas de sol");
+        }
+
+
+    </script>
+
+</body>
+
+</html>

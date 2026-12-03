@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+ <script>
+        let ch = prompt("Donner la date de naissance (jj/mm/aaaa) :");
+
+        let t = ch.split("/");<!--bech nfasil binathom fi liste 3oth for ow chaine-->
+
+        let j = Number(t[0]);
+        let m = Number(t[1]);
+        let a = Number(t[2]);
+
+        let d = new Date();
+
+        let ageA = d.getFullYear() - a;
+        let ageM = d.getMonth() + 1 - m;<!--5ater yabda mn 0<=m<=11-->
+
+        alert(ageA + " ans et " + ageM + " mois");
+    </script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let jours = ["Dimanche", "Lundi", "Mardi", "Mercredi","Jeudi", "Vendredi", "Samedi"];
+
+        let mois = ["Janvier", "Février", "Mars", "Avril","Mai", "Juin", "Juillet", "Août","Septembre", "Octobre", "Novembre", "Décembre"];
+
+        let d = new Date();
+
+        let j = d.getDate();
+        let m = d.getMonth();
+        let a = d.getFullYear();
+        let jour = d.getDay();
+
+        document.write(jours[jour] + " " + j + " " + mois[m] + " " + a);
+    </script>
+
+</body>
+
+</html>
